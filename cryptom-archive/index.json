@@ -2,6 +2,62 @@
  "format": 2,
  "tables": {
   "market_daily": {
+   "2026-09-21": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1833,
+    "sha256": "666fbb318fd6875536979195fbf27220bb933b57d5e7f3c4e131fef30465d180"
+   },
+   "2026-09-22": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1844,
+    "sha256": "f5558ced69b71e00d6db313f3b4766966a2b6a5cbc624a6b273600032af19ec9"
+   },
+   "2026-09-23": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1830,
+    "sha256": "ed009b5a2ab60cc023c00b5a3a30d048298290abddb2e8e39429ad68f1d3644d"
+   },
+   "2026-09-24": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 28,
+    "bytes": 1894,
+    "sha256": "f6c032199af342943c037b4835ed45135f8c57b3afda3b12e2468150e8af96a8"
+   },
+   "2026-09-25": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 28,
+    "bytes": 1892,
+    "sha256": "76b7b42a36c0c6989dcfbdf2ec713e59002328b653819e769f0fb64e9492f6c7"
+   },
+   "2026-09-26": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 28,
+    "bytes": 1869,
+    "sha256": "de210ef9dab8605d7b29ea0e8e868f3f405c6d9d20b6c2d121902ae472c023cd"
+   },
+   "2026-09-27": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 28,
+    "bytes": 1888,
+    "sha256": "b9a70d446d1128f991c47b77d54c704d569efe0886a9c6492a5ddc6aedcb0b57"
+   },
    "2026-09-28": {
     "source": "replay",
     "generator": "market-daily",
