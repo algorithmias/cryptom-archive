@@ -2,13 +2,80 @@
  "format": 2,
  "tables": {
   "market_daily": {
+   "2026-06-29": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1817,
+    "sha256": "d2d929eb25eb4a99108007c543e2b119a102b3eeee12cbdde42991e78b371263"
+   },
+   "2026-06-30": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1798,
+    "sha256": "85cb05d38d880e322e06b33d329e8f32b05595d1bf94bd054c079c9c81bceec6"
+   },
+   "2026-07-01": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1797,
+    "sha256": "fa7eb7a03b30e981f2a3efa1a386b60261d2770306f7ad5dd552acb0571c4e8c",
+    "in": "2026-07"
+   },
+   "2026-07-02": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1793,
+    "sha256": "a41ec21eceec56dbec9153061604b57bc267583c9f182954813e7dea37667ed1",
+    "in": "2026-07",
+    "at": 27
+   },
+   "2026-07-03": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1803,
+    "sha256": "cb3373c1a16c93b0fc613df599106d4e39a77ae5463eb05f334acf63f4fa8ac3",
+    "in": "2026-07",
+    "at": 54
+   },
+   "2026-07-04": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1802,
+    "sha256": "493a6c6e3795070306c68e087f047e59273843b70c7be558a8f3cc0092d0e9e9",
+    "in": "2026-07",
+    "at": 81
+   },
+   "2026-07-05": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1811,
+    "sha256": "0582a885f6734f40732ba2405e8e57e9e856b861ec1906820281c2b800e3d3c0",
+    "in": "2026-07",
+    "at": 108
+   },
    "2026-07-06": {
     "source": "replay",
     "generator": "market-daily",
     "version": 1,
     "rows": 27,
     "bytes": 1807,
-    "sha256": "f4851bc4dcbcdbdab6ec572e620f803b098661921092499f55828604b0617077"
+    "sha256": "f4851bc4dcbcdbdab6ec572e620f803b098661921092499f55828604b0617077",
+    "in": "2026-07",
+    "at": 135
    },
    "2026-07-07": {
     "source": "replay",
@@ -16,7 +83,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1808,
-    "sha256": "897d8de5c9e8aeaac728e31b91e7640bec4a213a3066017dcf5b623abb638b11"
+    "sha256": "897d8de5c9e8aeaac728e31b91e7640bec4a213a3066017dcf5b623abb638b11",
+    "in": "2026-07",
+    "at": 162
    },
    "2026-07-08": {
     "source": "replay",
@@ -24,7 +93,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1802,
-    "sha256": "2b9387e7d35c9aed909f583ec24d05f1839f5a1369f7c0a89d4b0eaf64ab2a2f"
+    "sha256": "2b9387e7d35c9aed909f583ec24d05f1839f5a1369f7c0a89d4b0eaf64ab2a2f",
+    "in": "2026-07",
+    "at": 189
    },
    "2026-07-09": {
     "source": "replay",
@@ -32,7 +103,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1808,
-    "sha256": "b97e69f79cf60cf487f2da957b1f03c10ad8befdb86eabe2226e1bd812bee871"
+    "sha256": "b97e69f79cf60cf487f2da957b1f03c10ad8befdb86eabe2226e1bd812bee871",
+    "in": "2026-07",
+    "at": 216
    },
    "2026-07-10": {
     "source": "replay",
@@ -40,7 +113,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1792,
-    "sha256": "fc4cfd979353a2a597fb2cf97a8a3493b7fee2a0b845dca3c5aab6a7a46e1e08"
+    "sha256": "fc4cfd979353a2a597fb2cf97a8a3493b7fee2a0b845dca3c5aab6a7a46e1e08",
+    "in": "2026-07",
+    "at": 243
    },
    "2026-07-11": {
     "source": "replay",
@@ -48,7 +123,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1801,
-    "sha256": "70929c5ca4c4b0e33ab35454db76c37bd1e2f69d5e55b77a4137462999b0f3ab"
+    "sha256": "70929c5ca4c4b0e33ab35454db76c37bd1e2f69d5e55b77a4137462999b0f3ab",
+    "in": "2026-07",
+    "at": 270
    },
    "2026-07-12": {
     "source": "replay",
@@ -56,7 +133,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1804,
-    "sha256": "404ad15636a142aa1322ba962171bfa013ebe6b5adcecc58e20532f06bfa4253"
+    "sha256": "404ad15636a142aa1322ba962171bfa013ebe6b5adcecc58e20532f06bfa4253",
+    "in": "2026-07",
+    "at": 297
    },
    "2026-07-13": {
     "source": "replay",
@@ -64,7 +143,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1799,
-    "sha256": "355fed77b2915fb8ed8c2bdf1d85faed39f41cb951072798b8e7b1462af55fe8"
+    "sha256": "355fed77b2915fb8ed8c2bdf1d85faed39f41cb951072798b8e7b1462af55fe8",
+    "in": "2026-07",
+    "at": 324
    },
    "2026-07-14": {
     "source": "replay",
@@ -72,7 +153,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1770,
-    "sha256": "282749d9f29dd3a840a46f3f55f35e6ce7407c3e3a78a0d85d9700a70b023c80"
+    "sha256": "282749d9f29dd3a840a46f3f55f35e6ce7407c3e3a78a0d85d9700a70b023c80",
+    "in": "2026-07",
+    "at": 351
    },
    "2026-07-15": {
     "source": "replay",
@@ -80,7 +163,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1795,
-    "sha256": "1ba417ca41d60aa0c8d1b6c21aaebe1a857d64b452cffa2beb184916d34d1630"
+    "sha256": "1ba417ca41d60aa0c8d1b6c21aaebe1a857d64b452cffa2beb184916d34d1630",
+    "in": "2026-07",
+    "at": 378
    },
    "2026-07-16": {
     "source": "replay",
@@ -88,7 +173,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1809,
-    "sha256": "85ad774b0d8019d580d7ba53f58e5716b6b57ee51e98f276cb99679b02be1313"
+    "sha256": "85ad774b0d8019d580d7ba53f58e5716b6b57ee51e98f276cb99679b02be1313",
+    "in": "2026-07",
+    "at": 405
    },
    "2026-07-17": {
     "source": "replay",
@@ -96,7 +183,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1811,
-    "sha256": "9a0785c43611bb4876a64254264020748cfb56514a466494b7679b87e293752f"
+    "sha256": "9a0785c43611bb4876a64254264020748cfb56514a466494b7679b87e293752f",
+    "in": "2026-07",
+    "at": 432
    },
    "2026-07-18": {
     "source": "replay",
@@ -104,7 +193,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1795,
-    "sha256": "c10584f1d13db5612b5546814d53398b1838779132c7106f7fc7cfdb0e99282e"
+    "sha256": "c10584f1d13db5612b5546814d53398b1838779132c7106f7fc7cfdb0e99282e",
+    "in": "2026-07",
+    "at": 459
    },
    "2026-07-19": {
     "source": "replay",
@@ -112,7 +203,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1809,
-    "sha256": "f855bdd438dc291fd5c2ca336cbc2ac28822dfde68e575bfb9cf343534ee440b"
+    "sha256": "f855bdd438dc291fd5c2ca336cbc2ac28822dfde68e575bfb9cf343534ee440b",
+    "in": "2026-07",
+    "at": 486
    },
    "2026-07-20": {
     "source": "replay",
@@ -120,7 +213,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1790,
-    "sha256": "ba39f622bb7a0a6a90017702d8d0602cbc76a26ef4f9628ddcd44ffc97015a8b"
+    "sha256": "ba39f622bb7a0a6a90017702d8d0602cbc76a26ef4f9628ddcd44ffc97015a8b",
+    "in": "2026-07",
+    "at": 513
    },
    "2026-07-21": {
     "source": "replay",
@@ -128,7 +223,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1812,
-    "sha256": "bd551355038a5a8339f3410fb4d577000fa7dafbceacaaa85b2741e131209225"
+    "sha256": "bd551355038a5a8339f3410fb4d577000fa7dafbceacaaa85b2741e131209225",
+    "in": "2026-07",
+    "at": 540
    },
    "2026-07-22": {
     "source": "replay",
@@ -136,7 +233,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1794,
-    "sha256": "1193ed67a369b6821c2ee99bd54f2eabd6e620c15fe9ca8a6957a26b4c9ea955"
+    "sha256": "1193ed67a369b6821c2ee99bd54f2eabd6e620c15fe9ca8a6957a26b4c9ea955",
+    "in": "2026-07",
+    "at": 567
    },
    "2026-07-23": {
     "source": "replay",
@@ -144,7 +243,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1800,
-    "sha256": "89624b125f15f89948a7d6d30b3bc515c0255fd87c8441ad3c9cacff934adfdf"
+    "sha256": "89624b125f15f89948a7d6d30b3bc515c0255fd87c8441ad3c9cacff934adfdf",
+    "in": "2026-07",
+    "at": 594
    },
    "2026-07-24": {
     "source": "replay",
@@ -152,7 +253,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1814,
-    "sha256": "210119ad94eac8c3fc599ab724d0297c972d67f9d70023202f98fa04cb9a29d2"
+    "sha256": "210119ad94eac8c3fc599ab724d0297c972d67f9d70023202f98fa04cb9a29d2",
+    "in": "2026-07",
+    "at": 621
    },
    "2026-07-25": {
     "source": "replay",
@@ -160,7 +263,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1793,
-    "sha256": "e9302bfc2e5b0f1e786ba55713cad606eab14e3cc5dc5036793285cd20fbe3ad"
+    "sha256": "e9302bfc2e5b0f1e786ba55713cad606eab14e3cc5dc5036793285cd20fbe3ad",
+    "in": "2026-07",
+    "at": 648
    },
    "2026-07-26": {
     "source": "replay",
@@ -168,7 +273,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1786,
-    "sha256": "6fcbbee5b71db11edbd5abdff6fd6f6a84987e5faa44e3f66ece5433a199ea2f"
+    "sha256": "6fcbbee5b71db11edbd5abdff6fd6f6a84987e5faa44e3f66ece5433a199ea2f",
+    "in": "2026-07",
+    "at": 675
    },
    "2026-07-27": {
     "source": "replay",
@@ -176,7 +283,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1771,
-    "sha256": "1319a5f976b20259e725d93abe36cf91dbf93fb1133afc559c106476e8144269"
+    "sha256": "1319a5f976b20259e725d93abe36cf91dbf93fb1133afc559c106476e8144269",
+    "in": "2026-07",
+    "at": 702
    },
    "2026-07-28": {
     "source": "replay",
@@ -184,7 +293,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1801,
-    "sha256": "6943efb90dfa2c6960bee5b35f614fb7bdead89f514fcf8ac45d1c78f74aa020"
+    "sha256": "6943efb90dfa2c6960bee5b35f614fb7bdead89f514fcf8ac45d1c78f74aa020",
+    "in": "2026-07",
+    "at": 729
    },
    "2026-07-29": {
     "source": "replay",
@@ -192,7 +303,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1794,
-    "sha256": "b6a75e58c3b134b88aae3b411fc4d1324d003b98f41cba5ae02550bcb4df11dc"
+    "sha256": "b6a75e58c3b134b88aae3b411fc4d1324d003b98f41cba5ae02550bcb4df11dc",
+    "in": "2026-07",
+    "at": 756
    },
    "2026-07-30": {
     "source": "replay",
@@ -200,7 +313,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1799,
-    "sha256": "39bcb146271e3fb9e4d61ea3c4104a9088af8616cf663ddb353227206e1c4cfa"
+    "sha256": "39bcb146271e3fb9e4d61ea3c4104a9088af8616cf663ddb353227206e1c4cfa",
+    "in": "2026-07",
+    "at": 783
    },
    "2026-07-31": {
     "source": "replay",
@@ -208,7 +323,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1798,
-    "sha256": "960dc13a74b9bf647a6069d572ead134c6c487219a37f88528254c39f9d2cab8"
+    "sha256": "960dc13a74b9bf647a6069d572ead134c6c487219a37f88528254c39f9d2cab8",
+    "in": "2026-07",
+    "at": 810
    },
    "2026-08-01": {
     "source": "replay",
@@ -1587,6 +1704,11 @@
  },
  "bundles": {
   "market_daily": {
+   "2026-07": {
+    "rows": 837,
+    "bytes": 46162,
+    "sha256": "6e619e390a53044a2a4382e4bce843ea02f9ba668a2c9c603a0c4427f4626458"
+   },
    "2026-08": {
     "rows": 837,
     "bytes": 46197,
