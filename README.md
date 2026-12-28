@@ -1,6 +1,6 @@
 # cryptom-archive
 
-Cryptom's public daily archive. Every table is one gzip JSONL file per UTC day, at `cryptom-archive/<table>/<YYYY>/<YYYY-MM-DD>.jsonl.gz`. It holds market data and anonymous aggregates only, never a user's data.
+Cryptom's public daily archive. Every table is gzip JSONL, one row a line. The newest weeks are one file a UTC day, at `cryptom-archive/<table>/<YYYY>/<YYYY-MM-DD>.jsonl.gz`. A month that closed more than 35 days ago, and is whole (or older than the table's earliest gap), is one file at `cryptom-archive/<table>/<YYYY>/<YYYY-MM>.jsonl.gz`. In index.json each of its days names the month (`in`) and its lines (`at`, `rows`), and `bundles` gives each month file's size and sha256. A correction to a rolled day is written as a day file and folded back into the month on the next run. So the file count grows by one per table per month, and a reader fetches at most a month to show a day. It holds market data and anonymous aggregates only, never a user's data.
 
 | table | one row is | made by |
 |---|---|---|
