@@ -11,6 +11,62 @@
    }
   },
   "market_daily": {
+   "2025-09-23": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1838,
+    "sha256": "601a589459b233dd69e9d2ee160e6b62a1e721ce7b8311ed54bd1b5b6c609662"
+   },
+   "2025-09-24": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1808,
+    "sha256": "8ce18588bd9d5ee36b70b3b928b9d73648fbcf41d0e6fe729bf8d12f0e6e761d"
+   },
+   "2025-09-25": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1813,
+    "sha256": "39f7f47509db5e65b1f1dd3c17072b0ce6d81dd2e557d5880bb8bdfab2b4db66"
+   },
+   "2025-09-26": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1804,
+    "sha256": "3871ad28cb61fdc7dfb6bf47cc868c579af900c77b0975ecf8ac95e18b45ca24"
+   },
+   "2025-09-27": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1825,
+    "sha256": "045273bd82c3ef4cd931a338981597756f1eac6bc095934456ecd87c2505f7f2"
+   },
+   "2025-09-28": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1805,
+    "sha256": "fe1572c8c688ed774028d347569b1af93898ffc8e759ddc63cf07a35c95f9f6f"
+   },
+   "2025-09-29": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1834,
+    "sha256": "8acd8035b9d3b3f0eb7dbd5ffafdb355b91766b5d304165f79bab10fb8472454"
+   },
    "2025-09-30": {
     "source": "replay",
     "generator": "market-daily",
