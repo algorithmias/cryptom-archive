@@ -11,13 +11,563 @@
    }
   },
   "market_daily": {
+   "2024-11-26": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1833,
+    "sha256": "29bcfd017831b7c7432f1530a7e95a22e8a937746fb64b35e54d9d72340bf807"
+   },
+   "2024-11-27": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1847,
+    "sha256": "7276a7945dddadddfb197ac1fb0c52f9b6fb7273e588651971f83bf920bf3655"
+   },
+   "2024-11-28": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1846,
+    "sha256": "8b2907cfb4efecde4ec4f3cc82afe3b0b07f450439fbea335c53957616505095"
+   },
+   "2024-11-29": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1848,
+    "sha256": "7acb6c96b7b7b445f30f5eaaecb85daf5930b2b094a1cd2cbd258674970987d8"
+   },
+   "2024-11-30": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1845,
+    "sha256": "5de576936cc7bf39797771e5a0586054e2e5913441a5c3dfa42128ba2d2b3ca0"
+   },
+   "2024-12-01": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1868,
+    "sha256": "4160aa30fe3fc99f31c656b465e4340235005a1465cb5a4c4f6bd5a9f36f5844",
+    "in": "2024-12"
+   },
+   "2024-12-02": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1847,
+    "sha256": "5ad40abf88a88ed7c1617f606d3fd9a59ecb70c6ce14b1f0e6002921f3ea1f15",
+    "in": "2024-12",
+    "at": 27
+   },
+   "2024-12-03": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1850,
+    "sha256": "607c5eb8c5b4c4d013841ed1959de05125aab52206974e7190b4f3f7e185c127",
+    "in": "2024-12",
+    "at": 54
+   },
+   "2024-12-04": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1847,
+    "sha256": "baf349041f4a7b789e28ad1f8b36e09c792ca827ca93314d96c971dc25707d81",
+    "in": "2024-12",
+    "at": 81
+   },
+   "2024-12-05": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1865,
+    "sha256": "4424937d824ab00e17d3170aeba22313800f7b4437f0398d542cd10c6e34b28d",
+    "in": "2024-12",
+    "at": 108
+   },
+   "2024-12-06": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1827,
+    "sha256": "a253a3cbe29c0c8320418b25f5bf4e563e55bf07cc9076c912c78a40010f75d0",
+    "in": "2024-12",
+    "at": 135
+   },
+   "2024-12-07": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1841,
+    "sha256": "307b5cceece5daa3600625a56e0d2ecd96b4c63a9caacacb9690e8b26c3b0ce2",
+    "in": "2024-12",
+    "at": 162
+   },
+   "2024-12-08": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1857,
+    "sha256": "ec69f2fe7348818a6c85d708340f6a23cca4c844c920bc3fa84618c287584f01",
+    "in": "2024-12",
+    "at": 189
+   },
+   "2024-12-09": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1824,
+    "sha256": "937b5cf76c64547807093e40a05d304515030f42d7057c1a93b654447a90e4b8",
+    "in": "2024-12",
+    "at": 216
+   },
+   "2024-12-10": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1850,
+    "sha256": "d9da943bb058244fc0eb07aaf7a0f603b1b1d3d0932eb854e6d3ad6fc336ffbb",
+    "in": "2024-12",
+    "at": 243
+   },
+   "2024-12-11": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1833,
+    "sha256": "5eee99bd1c11993543e0c379bbd227262d133e2a84adfe3802c027b673907ba0",
+    "in": "2024-12",
+    "at": 270
+   },
+   "2024-12-12": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1840,
+    "sha256": "52e3a95228286547e9c485168d17a4317851b70ee3d528d99142a5369ff5bd58",
+    "in": "2024-12",
+    "at": 297
+   },
+   "2024-12-13": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1858,
+    "sha256": "2f6966c69f529fa451945e484304c75aeb9ad444d4f5ff48b0c5874fc6cbe49d",
+    "in": "2024-12",
+    "at": 324
+   },
+   "2024-12-14": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1837,
+    "sha256": "9c33bc6a33ca7bb97d87fb7123db1e24e4d075f47d11657e0672a6312bacc7f0",
+    "in": "2024-12",
+    "at": 351
+   },
+   "2024-12-15": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1837,
+    "sha256": "f8516ab7d70ba931640c97eb78ee7dd7c6fc2937cf77c4ae3ee6c8b36b7294cf",
+    "in": "2024-12",
+    "at": 378
+   },
+   "2024-12-16": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1835,
+    "sha256": "7902e0839fa6d687c34394366b12b1f4c12527891f3cdc41961337f6fa9a101b",
+    "in": "2024-12",
+    "at": 405
+   },
+   "2024-12-17": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1846,
+    "sha256": "f1b9c67517ad4ae9387dc1e72e929471ac127355fed0412bb97158d4e7f556ca",
+    "in": "2024-12",
+    "at": 432
+   },
+   "2024-12-18": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1810,
+    "sha256": "0333fc3afc0cefa6b4696a727ccca540825f3144ef9f0d980e3a90621fe1549c",
+    "in": "2024-12",
+    "at": 459
+   },
+   "2024-12-19": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1833,
+    "sha256": "8669259decd867320d605850e5764781e58a6511e4011300c3ac2c42694faa45",
+    "in": "2024-12",
+    "at": 486
+   },
+   "2024-12-20": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1843,
+    "sha256": "2ba8cde210246cf245c7e24e5dc133d82529f68d779f87fb179c25d0f5f5bf73",
+    "in": "2024-12",
+    "at": 513
+   },
+   "2024-12-21": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1829,
+    "sha256": "30c34c3d0ca551c7118bea0c77910367a1d366ba7a2732bf5fb52541f0320c8b",
+    "in": "2024-12",
+    "at": 540
+   },
+   "2024-12-22": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1829,
+    "sha256": "121cbc0a2cd99137ae6805fb4cc0871af54dfa0a7aa0a9488ca8b8f5ca8ba2e4",
+    "in": "2024-12",
+    "at": 567
+   },
+   "2024-12-23": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1828,
+    "sha256": "dc3bd1f6cbdabada54baaf4f02830a28eb48f8b874c0fc1640bc0b0094e8377d",
+    "in": "2024-12",
+    "at": 594
+   },
+   "2024-12-24": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1838,
+    "sha256": "b598f7f6ddcf9853108d6dc89d81fad12b91cd665c9ace97dea14cb63b785d55",
+    "in": "2024-12",
+    "at": 621
+   },
+   "2024-12-25": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1831,
+    "sha256": "ca281bca1964e6e225465ca3ae813699512f1099394361a0998eb8c2ea392988",
+    "in": "2024-12",
+    "at": 648
+   },
+   "2024-12-26": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1814,
+    "sha256": "d75a179b71929f50ef38060c51e6c1cd3a2bfe04fdff9b4eb69c05725d147d90",
+    "in": "2024-12",
+    "at": 675
+   },
+   "2024-12-27": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1853,
+    "sha256": "052f3b75c7b0c729a64f0ff2f8c7d49f443b97f674e488a21c1eadc769607307",
+    "in": "2024-12",
+    "at": 702
+   },
+   "2024-12-28": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1822,
+    "sha256": "af460b6622ec88988c415829b6ddf9423a9cb922ce609e41fab207eca5bd5873",
+    "in": "2024-12",
+    "at": 729
+   },
+   "2024-12-29": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1814,
+    "sha256": "97f19e568cf7bd14f1557557e582b32df310dd1ccbc56144ca759c0f2f07e606",
+    "in": "2024-12",
+    "at": 756
+   },
+   "2024-12-30": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1836,
+    "sha256": "4877e24343d33dbb77734f8519bc8f50ec6652fca48831fe288ac4033aada68c",
+    "in": "2024-12",
+    "at": 783
+   },
+   "2024-12-31": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1827,
+    "sha256": "cef4d578904fb69fda9f431156ba495b601da9cd3ec354e1a0a89795935da5f9",
+    "in": "2024-12",
+    "at": 810
+   },
+   "2025-01-01": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1814,
+    "sha256": "2b9e58f675df45069bbc198bf004e5d7ff01f3bac0edac2237ecc753eb988af7",
+    "in": "2025-01"
+   },
+   "2025-01-02": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1825,
+    "sha256": "20be8a162bec1b45b810bb4a317ad9b0618881f69d875cf71b222f6baa6f45c1",
+    "in": "2025-01",
+    "at": 27
+   },
+   "2025-01-03": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1842,
+    "sha256": "35a5e64a2519cad74abe37ca116e13977dd7b4ad931243ed0ccca0d4ed7363d6",
+    "in": "2025-01",
+    "at": 54
+   },
+   "2025-01-04": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1843,
+    "sha256": "040189400ca64498631257bdc7ec99cfcfccff126fab52c517f81c9e32e8534e",
+    "in": "2025-01",
+    "at": 81
+   },
+   "2025-01-05": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1822,
+    "sha256": "9de48a33b02c9aad0e979f549c416e64bce0f2f62d5e2a848e4d19904683ef49",
+    "in": "2025-01",
+    "at": 108
+   },
+   "2025-01-06": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 27,
+    "bytes": 1830,
+    "sha256": "3560426731bf907e5799a1f1532aa2408ff5a627d7c219542454628a73a6c883",
+    "in": "2025-01",
+    "at": 135
+   },
+   "2025-01-07": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-08": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-09": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-10": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-11": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-12": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-13": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-14": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-15": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-16": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-17": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-18": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-19": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
+   "2025-01-20": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "in": "2025-01",
+    "at": 162
+   },
    "2025-01-21": {
     "source": "replay",
     "generator": "market-daily",
     "version": 1,
     "rows": 27,
     "bytes": 1828,
-    "sha256": "9ea6553f2d52379713777ed82fc48bbc9dd42c3dc0cad836641ee806e9e43390"
+    "sha256": "9ea6553f2d52379713777ed82fc48bbc9dd42c3dc0cad836641ee806e9e43390",
+    "in": "2025-01",
+    "at": 162
    },
    "2025-01-22": {
     "source": "replay",
@@ -25,7 +575,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1839,
-    "sha256": "1a045e362a9427e88879f2dae47b290d53b75022bd4109164b71c199401b238e"
+    "sha256": "1a045e362a9427e88879f2dae47b290d53b75022bd4109164b71c199401b238e",
+    "in": "2025-01",
+    "at": 189
    },
    "2025-01-23": {
     "source": "replay",
@@ -33,7 +585,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1846,
-    "sha256": "91fb3d21eeae3cfbc32e5a5973fa59c9e025213328f73b4730edb5625f8806fe"
+    "sha256": "91fb3d21eeae3cfbc32e5a5973fa59c9e025213328f73b4730edb5625f8806fe",
+    "in": "2025-01",
+    "at": 216
    },
    "2025-01-24": {
     "source": "replay",
@@ -41,7 +595,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1835,
-    "sha256": "e3b7dcd07d92ad253360dd8d00a813f50d0e2e76a1db8c72abd75fe5941221a4"
+    "sha256": "e3b7dcd07d92ad253360dd8d00a813f50d0e2e76a1db8c72abd75fe5941221a4",
+    "in": "2025-01",
+    "at": 243
    },
    "2025-01-25": {
     "source": "replay",
@@ -49,7 +605,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1823,
-    "sha256": "3851b2e8b22e0e464b778817453b24ea6a459a45b5efdda930f4f86fb42decec"
+    "sha256": "3851b2e8b22e0e464b778817453b24ea6a459a45b5efdda930f4f86fb42decec",
+    "in": "2025-01",
+    "at": 270
    },
    "2025-01-26": {
     "source": "replay",
@@ -57,7 +615,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1809,
-    "sha256": "1d83ba0f8a38d260cfb558dabf73a9c9f5e5591608fb97c4411df51b329181c4"
+    "sha256": "1d83ba0f8a38d260cfb558dabf73a9c9f5e5591608fb97c4411df51b329181c4",
+    "in": "2025-01",
+    "at": 297
    },
    "2025-01-27": {
     "source": "replay",
@@ -65,7 +625,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1853,
-    "sha256": "50289ecbddc0e835bb70839e1fd9a39d3f24e2139b8f19c08e04d4e9a403e0d1"
+    "sha256": "50289ecbddc0e835bb70839e1fd9a39d3f24e2139b8f19c08e04d4e9a403e0d1",
+    "in": "2025-01",
+    "at": 324
    },
    "2025-01-28": {
     "source": "replay",
@@ -73,7 +635,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1820,
-    "sha256": "4f2576b0be7e18e51998a1849715f5bc46270885eef78b4b7afe1e243286ba17"
+    "sha256": "4f2576b0be7e18e51998a1849715f5bc46270885eef78b4b7afe1e243286ba17",
+    "in": "2025-01",
+    "at": 351
    },
    "2025-01-29": {
     "source": "replay",
@@ -81,7 +645,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1819,
-    "sha256": "b98e66d02cfc01fccaa3c2dc23d3236f64d232099c5079751c436e1c50d4f946"
+    "sha256": "b98e66d02cfc01fccaa3c2dc23d3236f64d232099c5079751c436e1c50d4f946",
+    "in": "2025-01",
+    "at": 378
    },
    "2025-01-30": {
     "source": "replay",
@@ -89,7 +655,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1823,
-    "sha256": "f66c958def9fc9de05599b7d47e0f371f3c00c798e0b4233edd66bcd4dd87f10"
+    "sha256": "f66c958def9fc9de05599b7d47e0f371f3c00c798e0b4233edd66bcd4dd87f10",
+    "in": "2025-01",
+    "at": 405
    },
    "2025-01-31": {
     "source": "replay",
@@ -97,7 +665,9 @@
     "version": 1,
     "rows": 27,
     "bytes": 1827,
-    "sha256": "1f2ad8ba99137978b37dd2b861bc956181f748703f3b13904eb2e6b1cab3ec8f"
+    "sha256": "1f2ad8ba99137978b37dd2b861bc956181f748703f3b13904eb2e6b1cab3ec8f",
+    "in": "2025-01",
+    "at": 432
    },
    "2025-02-01": {
     "source": "replay",
@@ -6915,6 +7485,16 @@
  },
  "bundles": {
   "market_daily": {
+   "2024-12": {
+    "rows": 837,
+    "bytes": 47923,
+    "sha256": "87e6cdfcdee18223b67d004d9ba70ef9f89ccbb290391ccd13dd4d3047e4ac54"
+   },
+   "2025-01": {
+    "rows": 459,
+    "bytes": 26330,
+    "sha256": "dd352342df76e84af4500073560a2a335d32afa735ed1596861a8eeabf7cd780"
+   },
    "2025-02": {
     "rows": 756,
     "bytes": 42770,
