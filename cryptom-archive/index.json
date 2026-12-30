@@ -2,6 +2,14 @@
  "format": 2,
  "tables": {
   "intel_events": {
+   "2025-12-01": {
+    "source": "replay",
+    "generator": "intel-replay",
+    "version": 1,
+    "rows": 9,
+    "bytes": 2307,
+    "sha256": "27d1a4db4da23a5fcd97e114b75ff8bea507f8ca050a6ee5cd02083246c65c89"
+   },
    "2026-12-28": {
     "source": "live",
     "generator": "cryptom-api",
