@@ -2,13 +2,22 @@
  "format": 2,
  "tables": {
   "intel_events": {
+   "2025-11-30": {
+    "source": "replay",
+    "generator": "intel-replay",
+    "version": 5,
+    "rows": 23,
+    "bytes": 4254,
+    "sha256": "b12be6639c202242eb5adc473a6599bc6a03c656a03d63cfd9b7391b633a7663"
+   },
    "2025-12-01": {
     "source": "replay",
     "generator": "intel-replay",
     "version": 5,
     "rows": 23,
     "bytes": 4681,
-    "sha256": "5a3124f98c69ff36ba977f5c08fdd461a69193c7edfb1ac2b5a23cfbdab50f9f"
+    "sha256": "5a3124f98c69ff36ba977f5c08fdd461a69193c7edfb1ac2b5a23cfbdab50f9f",
+    "in": "2025-12"
    },
    "2025-12-02": {
     "source": "replay",
@@ -16,7 +25,9 @@
     "version": 5,
     "rows": 24,
     "bytes": 5488,
-    "sha256": "279ef3bf028c2ffe94ea5bbc1a731e72837abb5bcafc842c1d2b5cf6a500164e"
+    "sha256": "279ef3bf028c2ffe94ea5bbc1a731e72837abb5bcafc842c1d2b5cf6a500164e",
+    "in": "2025-12",
+    "at": 23
    },
    "2025-12-03": {
     "source": "replay",
@@ -24,7 +35,9 @@
     "version": 5,
     "rows": 12,
     "bytes": 2565,
-    "sha256": "79384b9d61c81c4fb040db09bc45e44a9f4700f339f1ed81b7ba0325b9fd23f8"
+    "sha256": "79384b9d61c81c4fb040db09bc45e44a9f4700f339f1ed81b7ba0325b9fd23f8",
+    "in": "2025-12",
+    "at": 47
    },
    "2026-12-28": {
     "source": "live",
@@ -25292,6 +25305,13 @@
   }
  },
  "bundles": {
+  "intel_events": {
+   "2025-12": {
+    "rows": 59,
+    "bytes": 10946,
+    "sha256": "ab8118a43b4bdb56fcc09b063b6e2ae1be006ca8f1ec535da98bc9ed95a4e916"
+   }
+  },
   "market_daily": {
    "2020-01": {
     "rows": 496,
