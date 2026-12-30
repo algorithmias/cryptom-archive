@@ -5,10 +5,10 @@
    "2025-12-01": {
     "source": "replay",
     "generator": "intel-replay",
-    "version": 3,
-    "rows": 20,
-    "bytes": 4225,
-    "sha256": "5bfaf2e2fa82e21f94d6bc1dd62e8c5ec44ec18bc646f0a41b0835c501143431"
+    "version": 5,
+    "rows": 23,
+    "bytes": 4681,
+    "sha256": "5a3124f98c69ff36ba977f5c08fdd461a69193c7edfb1ac2b5a23cfbdab50f9f"
    },
    "2025-12-02": {
     "source": "replay",
