@@ -18,6 +18,14 @@
     "bytes": 5488,
     "sha256": "279ef3bf028c2ffe94ea5bbc1a731e72837abb5bcafc842c1d2b5cf6a500164e"
    },
+   "2025-12-09": {
+    "source": "replay",
+    "generator": "intel-replay",
+    "version": 4,
+    "rows": 0,
+    "bytes": 20,
+    "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+   },
    "2026-12-28": {
     "source": "live",
     "generator": "cryptom-api",
