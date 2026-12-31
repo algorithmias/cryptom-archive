@@ -69,6 +69,20 @@
     "rows": 7,
     "bytes": 1526,
     "sha256": "72f838a61d7eea5d6ec3449234a089b6037327a38125542beb024de3d635906a"
+   },
+   "2026-12-29": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 4,
+    "bytes": 970,
+    "sha256": "23616a9a2eec2e1f631df63f84349ec0db262c14f999ba4d07e2699c08c468b6"
+   },
+   "2026-12-30": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 26,
+    "bytes": 3540,
+    "sha256": "8ee0ae7d829957e651134809e10c1ecc8854bfc55387ec11291b6d70cb00d99e"
    }
   },
   "market_daily": {
@@ -25333,6 +25347,20 @@
     "rows": 3,
     "bytes": 4731,
     "sha256": "19ebbd0e1219330abbf60525dc694dbf06acac44cc7eb9f3776f7a21b7067057"
+   },
+   "2026-12-29": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 3,
+    "bytes": 4582,
+    "sha256": "7ae78a2d69dcd595e9a170a735e2739b30aedd7abf86bf3b1b637a44a4669ee2"
+   },
+   "2026-12-30": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 3,
+    "bytes": 5665,
+    "sha256": "f45d503931e4a41a766c05692145c361b08bd9aa5b81300a3f9998bc870b5bee"
    }
   }
  },
