@@ -25345,6 +25345,14 @@
     "rows": 28,
     "bytes": 1844,
     "sha256": "3a1c1a86d777668725017b9c405cfd3e2743623699c9c94dc5c1760ebc7cc173"
+   },
+   "2026-12-31": {
+    "source": "replay",
+    "generator": "market-daily",
+    "version": 1,
+    "rows": 28,
+    "bytes": 1868,
+    "sha256": "32021f3d1095df9e4e72ee39b88cd6dfa5cb67a0ee96c8ad704ab8afbe289d4d"
    }
   },
   "signals": {
