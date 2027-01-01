@@ -83,6 +83,13 @@
     "rows": 26,
     "bytes": 3540,
     "sha256": "8ee0ae7d829957e651134809e10c1ecc8854bfc55387ec11291b6d70cb00d99e"
+   },
+   "2026-12-31": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 13,
+    "bytes": 1939,
+    "sha256": "00effda1ed9fb485d8f21c9b1be2cdc0871fc52d4d63615e71b6ffdd43cf5a18"
    }
   },
   "market_daily": {
@@ -25361,6 +25368,13 @@
     "rows": 3,
     "bytes": 5665,
     "sha256": "f45d503931e4a41a766c05692145c361b08bd9aa5b81300a3f9998bc870b5bee"
+   },
+   "2026-12-31": {
+    "source": "live",
+    "generator": "cryptom-api",
+    "rows": 3,
+    "bytes": 6524,
+    "sha256": "5c4de1b7780160c826f7dca51ba6f79336b9ef029bc3ef91c9a28473021c9bad"
    }
   },
   "signals_replay": {
