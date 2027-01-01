@@ -25386,11 +25386,74 @@
    }
   },
   "signals_replay": {
+   "2026-12-03": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 25300,
+    "sha256": "c229452aef1a5f160634b576968361d74012b2d5007bc6483a79d0c280b408c6"
+   },
+   "2026-12-04": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 22368,
+    "sha256": "c83afa0c7c9cfa6d70fa444775dadcf45e65db1c5f491a42d0fcadd7aae5cfa6"
+   },
+   "2026-12-05": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 19552,
+    "sha256": "5b48f005431b2bb1bcecd2aa9c54b63f76b8659ab3ac806b76b61df6d021454f"
+   },
+   "2026-12-06": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 20134,
+    "sha256": "92f29e66c771d437b577852c745a2ae7725af1f71a17a8a7958a7a552196fc50"
+   },
+   "2026-12-07": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 20971,
+    "sha256": "ae739943f025ae2ab30182e5f42eeff3ed90ef715d0ada9a5daa96b476b5a7d7"
+   },
+   "2026-12-08": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 21945,
+    "sha256": "d0962e1374440838cafa0de1c87dec97566c16f753fa303a9fdc8081268cc6e7"
+   },
+   "2026-12-09": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-05-07",
+    "rows": 27,
+    "bytes": 22046,
+    "sha256": "943fe31cd7538ccb213eb8e7218bf4f410810395620f5bb0fae9eb7cde9ce0a5"
+   },
    "2026-12-10": {
     "source": "replay",
     "generator": "signals-replay",
     "version": 1,
-    "warm_from": "2026-05-14",
+    "warm_from": "2026-05-07",
     "rows": 27,
     "bytes": 22672,
     "sha256": "67df63981fadeb9af0c64ec6895057950159e637a7e7019e71242202d9dd65e8"
