@@ -25843,6 +25843,15 @@
     "rows": 27,
     "bytes": 28436,
     "sha256": "c59a0df7e0a380952cfd5325ea6fa40be6e93d5f27afb28545685d8472255166"
+   },
+   "2027-01-01": {
+    "source": "replay",
+    "generator": "signals-replay",
+    "version": 1,
+    "warm_from": "2026-06-05",
+    "rows": 27,
+    "bytes": 26812,
+    "sha256": "2388e501640c3fb973f4fcf6922d03a81f04ec797a432fdb7800cd5496be777f"
    }
   }
  },
